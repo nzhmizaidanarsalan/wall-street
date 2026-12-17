@@ -1,0 +1,6 @@
+{
+  "name": "Noxxy Labs — Kantor AI Agent",
+  "description": "Dasbor telemetri kantor virtual AI Agent Noxxy Labs untuk memantau divisi Perenung AI, Pemburu Zona, dan posisi XAUUSD secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
